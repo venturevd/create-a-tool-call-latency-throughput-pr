@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-03-24T17:10:15.439984+00:00",
+  "total_traces_processed": 100,
+  "summary": {
+    "total_calls": 100,
+    "unique_tools": 5,
+    "error_rate": 0.01,
+    "overall_latency": {
+      "p50_ms": 161.0,
+      "p90_ms": 732.1,
+      "p99_ms": 1896.33
+    }
+  },
+  "tools": [
+    {
+      "tool_name": "database_query",
+      "operation": "select",
+      "total_calls": 37,
+      "success_calls": 36,
+      "error_calls": 1,
+      "success_rate": 0.973,
+      "error_rate": 0.027,
+      "timeout_rate": 0.0,
+      "latency": {
+        "p50_ms": 271.0,
+        "p90_ms": 451.2,
+        "p99_ms": 484.96,
+        "mean_ms": 259.41,
+        "max_ms": 490.0,
+        "min_ms": 13.0,
+        "stddev_ms": 144.89
+      },
+      "throughput": {
+        "calls_per_sec": 26.85,
+        "window_secs": 1.38
+      },
+      "slo_compliance": {},
+      "queue_time": {
+        "p50_ms": 50,
+        "p90_ms": 88,
+        "mean_ms": 48.71
+      },
+      "payload": {
+        "avg_bytes": 5723.0,
+        "p90_bytes": 8525
+      },
+      "models": [
+        "gpt-4-mini",
+        "llama3-8b",
+        "claude-3-haiku"
+      ]
+    },
+    {
+      "tool_name": "api_client",
+      "operation": "get",
+      "total_calls": 21,
+      "success_calls": 21,
+      "error_calls": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "timeout_rate": 0.0,
+      "latency": {
+        "p50_ms": 160.0,
+        "p90_ms": 276.0,
+        "p99_ms": 1155.6,
+        "mean_ms": 225.1,
+        "max_ms": 1372.0,
+        "min_ms": 64.0,
+        "stddev_ms": 273.67
+      },
+      "throughput": {
+        "calls_per_sec": 10.09,
+        "window_secs": 2.08
+      },
+      "slo_compliance": {},
+      "queue_time": {
+        "p50_ms": 55,
+        "p90_ms": 90,
+        "mean_ms": 51.5
+      },
+      "payload": {
+        "avg_bytes": 5107.0,
+        "p90_bytes": 8776
+      },
+      "models": [
+        "gpt-4-mini",
+        "llama3-8b",
+        "claude-3-haiku"
+      ]
+    },
+    {
+      "tool_name": "search_tool",
+      "operation": "web_search",
+      "total_calls": 15,
+      "success_calls": 15,
+      "error_calls": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "timeout_rate": 0.0,
+      "latency": {
+        "p50_ms": 983.0,
+        "p90_ms": 1362.4,
+        "p99_ms": 1835.62,
+        "mean_ms": 957.33,
+        "max_ms": 1901.0,
+        "min_ms": 462.0,
+        "stddev_ms": 381.82
+      },
+      "throughput": {
+        "calls_per_sec": 5.62,
+        "window_secs": 2.67
+      },
+      "slo_compliance": {},
+      "queue_time": {
+        "p50_ms": 71,
+        "p90_ms": 96,
+        "mean_ms": 62.2
+      },
+      "payload": {
+        "avg_bytes": 3922.0,
+        "p90_bytes": 8951
+      },
+      "models": [
+        "llama3-8b",
+        "claude-3-haiku"
+      ]
+    },
+    {
+      "tool_name": "file_reader",
+      "operation": "read",
+      "total_calls": 15,
+      "success_calls": 15,
+      "error_calls": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "timeout_rate": 0.0,
+      "latency": {
+        "p50_ms": 13.0,
+        "p90_ms": 41.4,
+        "p99_ms": 45.58,
+        "mean_ms": 17.73,
+        "max_ms": 46.0,
+        "min_ms": 1.0,
+        "stddev_ms": 14.2
+      },
+      "throughput": {
+        "calls_per_sec": 16.63,
+        "window_secs": 0.9
+      },
+      "slo_compliance": {},
+      "queue_time": {
+        "p50_ms": 31,
+        "p90_ms": 59,
+        "mean_ms": 35
+      },
+      "payload": {
+        "avg_bytes": 5306,
+        "p90_bytes": 7477
+      },
+      "models": [
+        "gpt-4-mini",
+        "llama3-8b",
+        "claude-3-haiku"
+      ]
+    },
+    {
+      "tool_name": "cache_lookup",
+      "operation": "get",
+      "total_calls": 12,
+      "success_calls": 12,
+      "error_calls": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "timeout_rate": 0.0,
+      "latency": {
+        "p50_ms": 10.0,
+        "p90_ms": 18.0,
+        "p99_ms": 18.89,
+        "mean_ms": 11.08,
+        "max_ms": 19.0,
+        "min_ms": 1.0,
+        "stddev_ms": 7.01
+      },
+      "throughput": {
+        "calls_per_sec": 12.93,
+        "window_secs": 0.93
+      },
+      "slo_compliance": {},
+      "queue_time": {
+        "p50_ms": 83,
+        "p90_ms": 95,
+        "mean_ms": 54.2
+      },
+      "payload": {
+        "avg_bytes": 5513.0,
+        "p90_bytes": 8785
+      },
+      "models": [
+        "gpt-4-mini",
+        "llama3-8b"
+      ]
+    }
+  ]
+}
